@@ -1,0 +1,11 @@
+gradio
+langchain
+langchain-community
+langchain-groq
+langchain-google-genai
+langchain-text-splitters
+faiss-cpu
+pypdf
+google-generativeai
+requests
+python-dotenv
