@@ -302,5 +302,12 @@ If the answer isn't found in the PDF, the assistant can search the web.
 # START APP
 # ==========================
 
+
 if __name__ == "__main__":
-    iface.launch()
+    port = int(os.environ.get("PORT", 10000))
+
+    iface.launch(
+        server_name="0.0.0.0",
+        server_port=port,
+        share=False
+    )
